@@ -1,0 +1,160 @@
+import { StyleSheet } from "react-native";
+
+export const stylesJobitems = StyleSheet.create({
+    card: {
+        backgroundColor: "#FFFFFF",
+        borderRadius: 16,
+        padding: 20,
+        marginBottom: 12,
+        shadowColor: "#000",
+        shadowOffset: { width: 0, height: 2 },
+        shadowOpacity: 0.08,
+        shadowRadius: 8,
+        elevation: 3,
+        borderWidth: 1,
+        borderColor: "#F0F0F0",
+        position: "relative",
+    },
+    cardHeader: {
+        flexDirection: "row",
+        alignItems: "center",
+        marginBottom: 16,
+    },
+    companyLogo: {
+        width: 48,
+        height: 48,
+        borderRadius: 12,
+        backgroundColor: "#F8F9FA",
+    },
+    logoPlaceholder: {
+        width: 48,
+        height: 48,
+        borderRadius: 12,
+        backgroundColor: "#4A6FA5",
+        justifyContent: "center",
+        alignItems: "center",
+    },
+    logoText: {
+        color: "#FFFFFF",
+        fontSize: 20,
+        fontWeight: "600",
+    },
+    companyInfo: {
+        flex: 1,
+        marginLeft: 12,
+        marginRight: 12,
+    },
+    companyName: {
+        fontSize: 16,
+        fontWeight: "600",
+        color: "#2C3E50",
+        marginBottom: 4,
+    },
+    metaInfo: {
+        flexDirection: "column",
+    },
+    locationContainer: {
+        flexDirection: "row",
+        alignItems: "center",
+        marginBottom: 4,
+    },
+    locationText: {
+        fontSize: 13,
+        color: "#666",
+        marginLeft: 4,
+    },
+    jobMetaRow: {
+        flexDirection: "row",
+        flexWrap: "wrap",
+        gap: 6,
+    },
+    metaBadge: {
+        flexDirection: "row",
+        alignItems: "center",
+        backgroundColor: "#F0F4F8",
+        paddingHorizontal: 8,
+        paddingVertical: 4,
+        borderRadius: 12,
+        gap: 4,
+    },
+    metaBadgeText: {
+        fontSize: 11,
+        color: "#666",
+    },
+    jobTypeBadge: {
+        backgroundColor: "#F0F8FF",
+    },
+    fullTimeBadge: {
+        backgroundColor: "#E8F5E9",
+    },
+    partTimeBadge: {
+        backgroundColor: "#FFF3E0",
+    },
+    contractBadge: {
+        backgroundColor: "#F3E5F5",
+    },
+    headerRightSection: {
+        alignItems: "flex-end",
+        gap: 8,
+    },
+    dateBadge: {
+        backgroundColor: "#E8F4FF",
+        paddingHorizontal: 10,
+        paddingVertical: 6,
+        borderRadius: 12,
+    },
+    dateText: {
+        fontSize: 12,
+        color: "#4A6FA5",
+        fontWeight: "500",
+    },
+    favoriteButton: {
+        width: 36,
+        height: 36,
+        borderRadius: 18,
+        backgroundColor: "rgba(245, 247, 250, 0.8)",
+        justifyContent: "center",
+        alignItems: "center",
+        borderWidth: 1,
+        borderColor: "#EAEAEA",
+    },
+    jobTitle: {
+        fontSize: 18,
+        fontWeight: "700",
+        color: "#1A2530",
+        lineHeight: 24,
+        marginBottom: 16,
+    },
+    cardFooter: {
+        flexDirection: "row",
+        justifyContent: "space-between",
+        alignItems: "center",
+        paddingTop: 16,
+        borderTopWidth: 1,
+        borderTopColor: "#F0F0F0",
+    },
+    salaryContainer: {
+        flexDirection: "row",
+        alignItems: "center",
+    },
+    salaryText: {
+        fontSize: 14,
+        color: "#4CAF50",
+        fontWeight: "500",
+        marginLeft: 6,
+    },
+    applyButton: {
+        flexDirection: "row",
+        alignItems: "center",
+        backgroundColor: "#E8F4FF",
+        paddingHorizontal: 16,
+        paddingVertical: 10,
+        borderRadius: 12,
+    },
+    applyButtonText: {
+        fontSize: 14,
+        color: "#4A6FA5",
+        fontWeight: "600",
+        marginRight: 4,
+    },
+})
